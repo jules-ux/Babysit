@@ -1,0 +1,15 @@
+
+> babs-app@1.0.0 web
+> expo start --web
+
+Starting project at /app/babs-app
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web ./index.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web ./index.js ▓▓▓▓▓▓▓▓░░░░░░░░ 50.8% (161/304)
+Web ./index.js ▓▓▓▓▓▓▓▓░░░░░░░░ 50.8% ( 465/2122)
+Web ./index.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 64.2% (1700/2122)
+Web Bundled 13906ms index.js (2413 modules)
+ LOG  [web] Logs will appear in the browser console

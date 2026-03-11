@@ -1,0 +1,17 @@
+
+> babs-app@1.0.0 web
+> expo start --web
+
+Starting project at /app/babs-app
+TypeError: Cannot read properties of undefined (reading 'merchantIdentifier')
+TypeError: Cannot read properties of undefined (reading 'merchantIdentifier')
+    at withStripeIos (/app/babs-app/node_modules/@stripe/stripe-react-native/lib/commonjs/plugin/withStripe.js:1:1100)
+    at withStripe (/app/babs-app/node_modules/@stripe/stripe-react-native/lib/commonjs/plugin/withStripe.js:1:898)
+    at plugin (/app/babs-app/node_modules/@expo/config-plugins/build/plugins/withRunOnce.js:49:25)
+    at withRunOnce (/app/babs-app/node_modules/@expo/config-plugins/build/plugins/withRunOnce.js:37:10)
+    at /app/babs-app/node_modules/@expo/config-plugins/build/plugins/withRunOnce.js:48:12
+    at withStaticPlugin (/app/babs-app/node_modules/@expo/config-plugins/build/plugins/withStaticPlugin.js:146:12)
+    at /app/babs-app/node_modules/@expo/config-plugins/build/plugins/withPlugins.js:30:84
+    at Array.reduce (<anonymous>)
+    at withPlugins (/app/babs-app/node_modules/@expo/config-plugins/build/plugins/withPlugins.js:30:18)
+    at withConfigPlugins (/app/babs-app/node_modules/@expo/config/build/plugins/withConfigPlugins.js:35:47)
